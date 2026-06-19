@@ -1,0 +1,11 @@
+*.zip
+*.Zone.Identifier
+*_Zone.Identifier
+
+.DS_Store
+Thumbs.db
+
+exports/
+tmp/
+temp/
+scratch/
